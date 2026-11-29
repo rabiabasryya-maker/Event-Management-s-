@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Cinzel", Georgia, serif;
+  --color-navy-950: #060B18;
+  --color-navy-900: #0A1128;
+  --color-navy-850: #0E1B38;
+  --color-navy-800: #14244B;
+  --color-navy-700: #1D3168;
+  --color-gold-300: #F6D67A;
+  --color-gold-400: #E5B842;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #B89326;
+  --color-gold-700: #937318;
+  --color-champagne: #FDFBF7;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbars for admin tables and galleries */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A1128;
+}
+::-webkit-scrollbar-thumb {
+  background: #1D3168;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
